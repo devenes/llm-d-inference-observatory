@@ -1,0 +1,5 @@
+environment,is_simulated,index,request_id,status,http_status,ttfb_ms,ttft_ms,duration_ms,mean_itl_ms,p95_itl_ms,prompt_tokens,completion_tokens,tokens_per_sec,error_message
+mock,true,0,req_40c03d1ecbd041b6,completed,200,49.67,65.90,304.86,15.93,16.18,23,16,52.48,
+mock,true,1,req_5b0cac3611eb4ce6,completed,200,49.70,65.91,304.86,15.93,16.19,23,16,52.48,
+mock,true,2,req_ab31519919b34983,completed,200,44.93,61.19,295.27,15.60,16.45,23,16,54.19,
+mock,true,3,req_0d70b66441f443e8,completed,200,45.08,61.29,295.10,15.59,16.34,23,16,54.22,
